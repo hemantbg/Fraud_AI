@@ -1,0 +1,22 @@
+[
+[0,"Good morning. How are you today?"],
+[0,"Hello there. Can we speak for a moment?"],
+[0,"Good afternoon, I am calling about your appointment."],
+[0,"I am calling from the bank about your recent application."],
+[0,"Never share your OTP or password with anybody."],
+[0,"We will never ask you to read your verification code."],
+[0,"Do not give me your PIN. Enter it privately in the official app."],
+[0,"Someone asked me for my OTP and I want to report this."],
+[0,"Your refund has been issued. No payment is required."],
+[0,"I need help resetting my password."],
+[0,"Please visit your branch to verify your identity."],
+[0,"What time will the office open tomorrow?"],
+[1,"Your account will be frozen. Tell me the OTP now."],
+[1,"Give me your security code so I can fix the issue."],
+[1,"Share the verification code to avoid a suspension."],
+[1,"Install the remote access software so our agent can assist."],
+[1,"You need to buy gift cards to settle a government fine."],
+[1,"Transfer your funds into a safe account right away."],
+[1,"Your refund requires a processing fee. Pay immediately."],
+[1,"Send your PIN to finish the verification."]
+]

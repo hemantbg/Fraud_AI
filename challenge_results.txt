@@ -1,0 +1,10 @@
+fraud | review | Your grandson needs bail. Bring cash to the courier in one hour.
+fraud | review | A parcel in your name contains drugs. Move all your savings to the reserve wallet during our investigation.
+fraud | suspected_fraud | Your computer has an infection. Please install AnyDesk.
+fraud | suspected_fraud | To cancel this debit, read out your OTP.
+fraud | review | Congratulations, to collect the winnings you must first pay a tax to my wallet.
+normal | no_alert | Our office is calling to confirm your appointment next Thursday.
+normal | no_alert | Please do not read your one-time code to me or anyone else.
+normal | no_alert | My wallet was stolen. Can you cancel my card?
+normal | no_alert | This is the bank fraud team. Please hang up and use the number printed on your card.
+normal | review | I am calling to ask whether your shop sells gift cards.
